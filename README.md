@@ -38,7 +38,7 @@ frontend/
  index.html
 ## Setup
 Clone:
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git clone https://github.com/Pujitha0710/SKG.git
 cd YOUR_REPO
 Backend:
 cd backend
