@@ -88,9 +88,9 @@ export default function App() {
         {
           skill_name: skillData.skillName,
           rating: Number(skillData.rating ?? 1),
-          practice_hours: skillData.practiceHours,
-          projects: skillData.projects,
-          last_active_days: skillData.lastActiveDays,
+          practice_hours: Number(skillData.practiceHours),
+          projects: Number(skillData.projects),
+          last_active_days: Number(skillData.lastActiveDays),
           user_email: user?.email,
           user_name: user?.name,
         },

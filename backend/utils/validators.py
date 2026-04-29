@@ -3,7 +3,7 @@ def validate_skill_input(data):
     # Check rating first (better UX)
     if (
         "rating" not in data
-        or not isinstance(data["rating"], int)
+        or not isinstance(data["rating"], (int, float))
         or not (1 <= data["rating"] <= 10)
     ):
         return False, "rating must be between 1 and 10"
